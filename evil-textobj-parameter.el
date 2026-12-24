@@ -41,6 +41,7 @@
 ;;
 
 ;;; Code:
+(require 'evil)
 (require 'evil-macros)
 (require 'evil-common)
 (evil-define-text-object evil-textobj-parameter-inner-parameter (count &optional beg end type)
